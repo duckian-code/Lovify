@@ -1,0 +1,27 @@
+{
+  "name": "lovify",
+  "version": "1.0.0",
+  "description": "A cutesy mental health tracker to help you log your moods and days in a calm and private environment. Allows you to later reference these days and review the notes you have already set.",
+  "homepage": "https://github.com/duckian-code/Lovify#readme",
+  "bugs": {
+    "url": "https://github.com/duckian-code/Lovify/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/duckian-code/Lovify.git"
+  },
+  "license": "ISC",
+  "author": "Lily McClellan",
+  "type": "commonjs",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "mongodb": "^7.1.0",
+    "nodemon": "^3.1.14"
+  }
+}
